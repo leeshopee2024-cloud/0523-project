@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cherry Tumbler Cup Detail Page Production Checklist</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <div class="hero__content">
+        <p class="eyebrow">HLiKE / Pink Cherry Tumbler</p>
+        <h1>Cherry Tumbler Cup Detail Page Production Checklist</h1>
+        <p class="hero__lead">
+          粉色樱桃冰霸杯详情页 12 屏执行清单，用于统一设计师出图方向、页面卖点和 AI 生图提示词。
+        </p>
+
+        <div class="config-panel" aria-label="可配置合规开关">
+          <label class="switch-row">
+            <input id="hasTestReport" type="checkbox" />
+            <span class="switch-row__text">
+              <strong>hasTestReport</strong>
+              有测试报告时显示 12H HOT / 24H COLD；关闭时自动替换为 Long-lasting Hot / Cold。
+            </span>
+          </label>
+          <label class="switch-row">
+            <input id="capacityConfirmed" type="checkbox" />
+            <span class="switch-row__text">
+              <strong>capacityConfirmed</strong>
+              确认容量数据后，在参数页和提示词中显示 Capacity: 1.2L。
+            </span>
+          </label>
+        </div>
+
+        <div class="summary-grid" aria-label="整体设计规范摘要">
+          <article>
+            <span>Product Lock</span>
+            哑光粉色杯身、樱桃印花、银色不锈钢圈、粉盖、折叠吸管、大矩形手柄与 H LiKE logo 必须统一。
+          </article>
+          <article>
+            <span>Visual Tone</span>
+            浅粉、米粉、白色背景为主，甜美清新但保持商业化和高级感。
+          </article>
+          <article>
+            <span>Compliance</span>
+            避免绝对化和无依据承诺，不写 medical grade、100% leakproof、never rust、best / No.1。
+          </article>
+        </div>
+      </div>
+    </header>
+
+    <nav class="screen-nav" aria-label="12屏导航">
+      <a href="#top" class="screen-nav__home">Top</a>
+      <div id="navButtons" class="screen-nav__list"></div>
+    </nav>
+
+    <main class="page-shell">
+      <section class="intro-card" aria-label="项目说明">
+        <div>
+          <p class="section-label">Project Goal</p>
+          <h2>给设计师的一页式出图执行面板</h2>
+        </div>
+        <p>
+          页面按详情页顺序组织，每屏包含页面目标、尺寸、布局、标题文案、实拍参考、AI 出图提示词和设计注意事项。
+          点击任意“复制提示词”按钮即可复制对应屏的完整 prompt。
+        </p>
+      </section>
+
+      <section id="screensContainer" class="screens" aria-label="12屏执行清单"></section>
+
+      <section class="standard-section" id="standards">
+        <div class="standard-section__head">
+          <p class="section-label">Unified Guidelines</p>
+          <h2>统一设计规范</h2>
+        </div>
+
+        <div class="standard-grid">
+          <article class="standard-card">
+            <h3>产品一致性</h3>
+            <p>
+              所有页面必须统一以下元素：哑光粉色杯身、上半部分红色与浅粉色樱桃印花、顶部银色不锈钢圈、
+              粉色杯盖、折叠吸管结构、大矩形手柄、手柄内侧深灰色防滑片、H LiKE logo 位置。
+            </p>
+          </article>
+
+          <article class="standard-card">
+            <h3>页面风格</h3>
+            <p>
+              统一浅粉 / 米粉 / 白色背景；整体可爱但商业化；使用圆角卡片、干净排版、移动端友好；
+              不要一页少女风、一页科技风，风格要连续。
+            </p>
+          </article>
+
+          <article class="standard-card">
+            <h3>文案合规注意</h3>
+            <p>
+              不要写 medical grade，不要写 100% leakproof，不要写 never rust，不要写 best / No.1 / strongest 等绝对化表达。
+              12H HOT / 24H COLD 如无测试报告，使用 Long-lasting Hot / Long-lasting Cold。
+            </p>
+          </article>
+
+          <article class="standard-card">
+            <h3>实拍素材清单</h3>
+            <ul>
+              <li>正面整杯实拍：校正杯身比例、logo、樱桃图案密度。</li>
+              <li>吸管打开实拍：校正杯盖、透明盖片、折叠吸管结构。</li>
+              <li>手柄实拍：校正大矩形手柄和深灰色防滑握片。</li>
+              <li>杯底 / 杯口 / 背面实拍：补充参数页、多角度页和细节页。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite">Copied!</div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
